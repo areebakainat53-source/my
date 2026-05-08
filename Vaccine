@@ -1,0 +1,104 @@
+export default function ArexvyChatbotDemo() {
+  const faqs = [
+    {
+      question: "What is AREXVY used for?",
+      answer:
+        "AREXVY is a vaccine designed to help protect older adults from Respiratory Syncytial Virus (RSV), a virus that can cause serious lung infections and breathing problems.",
+    },
+    {
+      question: "Is AREXVY safe?",
+      answer:
+        "AREXVY went through extensive clinical trials before approval. Common side effects are usually mild and temporary, such as fatigue, headache, muscle pain, or soreness at the injection site.",
+    },
+    {
+      question: "Who should take AREXVY?",
+      answer:
+        "AREXVY is generally recommended for adults aged 60 years and older, especially those at higher risk of severe RSV disease. Patients should consult their healthcare provider for personalized advice.",
+    },
+    {
+      question: "Can AREXVY cause RSV infection?",
+      answer:
+        "No. AREXVY does not contain live RSV capable of causing infection. It helps the immune system recognize and fight the virus safely.",
+    },
+    {
+      question: "Why are some people hesitant about vaccines?",
+      answer:
+        "Vaccine hesitancy may come from misinformation, fear of side effects, lack of awareness, or distrust. Open conversations and evidence-based information help address these concerns.",
+    },
+  ];
+
+  return (
+    <div className="min-h-screen bg-gradient-to-br from-blue-50 to-cyan-100 flex items-center justify-center p-6">
+      <div className="w-full max-w-4xl bg-white rounded-3xl shadow-2xl overflow-hidden border border-slate-200">
+        <div className="bg-gradient-to-r from-cyan-600 to-blue-700 text-white p-6">
+          <h1 className="text-3xl font-bold">AREXVY Vaccine Support Chatbot</h1>
+          <p className="mt-2 text-cyan-100 text-lg">
+            Helping address RSV vaccine concerns through evidence-based answers.
+          </p>
+        </div>
+
+        <div className="grid md:grid-cols-2 gap-6 p-6">
+          <div className="bg-slate-50 rounded-2xl p-5 border border-slate-200">
+            <h2 className="text-xl font-semibold text-slate-800 mb-4">
+              Purpose of the Chatbot
+            </h2>
+
+            <ul className="space-y-3 text-slate-700">
+              <li>✔ Provide instant answers about AREXVY</li>
+              <li>✔ Reduce misinformation and fear</li>
+              <li>✔ Improve public vaccine confidence</li>
+              <li>✔ Encourage informed healthcare decisions</li>
+              <li>✔ Offer simple, accessible explanations</li>
+            </ul>
+
+            <div className="mt-6 bg-blue-100 border border-blue-200 rounded-xl p-4">
+              <p className="text-sm text-slate-700">
+                <span className="font-semibold">Presentation Idea:</span> During your slide presentation,
+                you can click each question live to simulate how the chatbot
+                would support patients with RSV vaccine concerns.
+              </p>
+            </div>
+          </div>
+
+          <div className="bg-slate-900 rounded-2xl p-5 text-white shadow-inner">
+            <div className="flex items-center justify-between border-b border-slate-700 pb-3 mb-4">
+              <div>
+                <h2 className="font-bold text-lg">AREXVY Assistant</h2>
+                <p className="text-xs text-green-400">Online • Evidence-Based Support</p>
+              </div>
+
+              <div className="w-10 h-10 rounded-full bg-cyan-500 flex items-center justify-center text-xl font-bold">
+                A
+              </div>
+            </div>
+
+            <div className="space-y-4 max-h-[500px] overflow-y-auto pr-2">
+              {faqs.map((faq, index) => (
+                <div
+                  key={index}
+                  className="bg-slate-800 rounded-2xl p-4 border border-slate-700 hover:border-cyan-400 transition-all duration-300"
+                >
+                  <p className="font-semibold text-cyan-300 mb-2">
+                    User: {faq.question}
+                  </p>
+
+                  <div className="bg-cyan-600/20 rounded-xl p-3 border border-cyan-500/30">
+                    <p className="text-slate-100 leading-relaxed">
+                      {faq.answer}
+                    </p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        <div className="bg-slate-100 px-6 py-4 border-t border-slate-200">
+          <p className="text-sm text-slate-600 text-center">
+            Educational Demonstration • RSV Vaccine Communication Strategy • AREXVY Public Awareness Project
+          </p>
+        </div>
+      </div>
+    </div>
+  );
+}
